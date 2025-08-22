@@ -1,0 +1,84 @@
+/* General Reset */
+* {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Auth Pages (Login/Signup) */
+body.auth {
+    background-color: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.container {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border: 1px solid #333;
+    width: 350px;
+    border-radius: 6px;
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+}
+.container h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+    text-align: center;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 15px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background: #333;
+    color: white;
+}
+input[type="submit"] {
+    background-color: #e50914;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input[type="submit"]:hover { background-color: #f40612; }
+a { color: #e50914; }
+
+/* Dashboard */
+body.dashboard {
+    background-color: #141414;
+    color: white;
+    min-height: 100vh;
+}
+.navbar {
+    background-color: #000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+.netflix-logo {
+    color: #e50914;
+    font-size: 24px;
+    font-weight: bold;
+}
+.nav-links a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+}
+.nav-links a:hover { color: #e50914; }
+
+.welcome {
+    margin: 50px;
+    text-align: center;
+}
